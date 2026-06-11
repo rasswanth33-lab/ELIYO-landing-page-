@@ -1,0 +1,6 @@
+{
+  "name": "Eliyo",
+  "description": "Premium Billing and Inventory Management Operating System for modern manufacturing businesses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
